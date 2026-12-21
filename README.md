@@ -1,32 +1,50 @@
-## Artem 👋
+# Artem Zhukov
 
-for start:
+**Data Scientist / Data Analyst** · Python, SQL, statistics · Tbilisi, Georgia (UTC+4)
+[LinkedIn](https://www.linkedin.com/in/artemjzhukov/) · [artemjzhukov@gmail.com](mailto:artemjzhukov@gmail.com)
 
-- 🔭 I’m currently seeking for a job
-- 🌱 I’m currently learning AI-agents and LLM/NLP
-- 👯 I’m looking to collaborate in volunteering
-- 🤔 I’m looking for help for transitioning my career into the Data Science field
-- ⚡ Fun fact: I'd worked in companies that sale hair and teeth, try to collect all head )
+I build models that end up in someone's working day. 15+ models and the reporting
+around them inside a $200M+ IT outsourcing group, one of which cut
+supply-chain costs by up to **$500K/month**; 10+ years in analytics before that,
+including financial modelling and budgeting for early-stage EdTech teams.
 
-## 🚀 Featured Projects
-Below is a selection of my key data science and machine learning projects. Each entry includes the problem statement, applied solutions, technologies used, and direct links to the code and live demonstrations.
+## Models I built
 
-## 🛠️ Machine Learning Projects
+| Model | Problem | Approach | Result |
+|---|---|---|---|
+| Bankruptcy scoring | Early-warning credit risk on 95 candidate variables | ANOVA, Lasso and SFS down to 30 features, then CatBoost | **ROC-AUC 0.954** |
+| Energy demand forecasting | Grid load for generation planning | Ridge regression, lag features, cyclical encoding | **R² 0.96** |
+| Churn-shaped class imbalance | Wine quality with a heavy minority class | Stratified split, over/under-sampling comparison, voting ensemble, SHAP for drivers | **F1 0.71, PR-AUC 0.83** |
+| Startup profitability | Regression on a small 50-row sample | EDA, preprocessing, linear regression vs gradient boosting | **R² 0.94** |
+| Supply-chain ordering (Maykor) | 30-40 daily requests, ~200 SKUs, buying at unit prices | Consumption statistics per district, analogue matching for the catalogue, lifecycle-end pull-in | Costs down by up to **$500K/month**, repair turnaround **-50%**, inventory turnover **+35%** |
+| Assortment and stock (Hairshop) | Dead stock and stockouts | Pareto analysis, per-item consumption statistics in MS Navision, multi-scenario forecasts with currency risk | Dead stock **-$200K (-30%)**, turnover **1.7x**, revenue **+15%** |
 
-| Project | Description & Business Value | Tech Stack | Key Results |
-| :--- | :--- | :--- | :--- |
-| **Portuguese Wine Quality Classification** | **Goal:** Predict wine quality to automate grading.<br>**Approach:** Solved high class imbalance using ensemble methods (Voting Classifier) combining Gradient Boosting and KNN.<br>**Notebook:** [Repository](https://github.com/Artemjzhukov/Portfolio/blob/main/portuguese-wine-quality-classification/) · [Notebook](https://github.com/Artemjzhukov/Portfolio/blob/main/portuguese-wine-quality-classification/Classification_Portuguese_Wines.ipynb) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Sklearn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) | 🏆 **PR-AUC: 0.83**<br>📈 **F1-Score: 0.71**<br><i>Best trade-off between precision and recall.</i> |
-| **Bankruptcy Prediction & Feature Selection** | **Goal:** Developed an early-warning system for bankruptcy.<br>**Approach:** Conducted a comparative study of Feature Selection methods (Lasso Regularization, SFS, ANOVA) and Gradient Boosting, identifying critical solvency indicators like Debt Ratio and ROA. Solved the 'curse of dimensionality' in financial data, identifying key solvency drivers.<br>**Notebook:** [Repository](https://github.com/Artemjzhukov/Portfolio/blob/main/bankruptcy-prediction/) · [Notebook](https://github.com/Artemjzhukov/Portfolio/blob/main/bankruptcy-prediction/Bancrupcy_features_selection.ipynb) | ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Sklearn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![CatBoost](https://img.shields.io/badge/catboost-%2300A1F1.svg?style=flat&logo=catboost&logoColor=white) ![LightGBM](https://img.shields.io/badge/lightgbm-%232C94E0.svg?style=flat&logo=lightgbm&logoColor=white) ![XGBoost](https://img.shields.io/badge/xgboost-%23F68E2E.svg?style=flat&logo=xgboost&logoColor=white) | 🏆 **ROC-AUC: 0.954** |
-| **📜 Historical Materials Analysis (Local RAG System)** | **In process:** Building a fully local, privacy-centric Retrieval-Augmented Generation (RAG) assistant to automate the semantic analysis of tutors historical text materials.<br> **Approach:** Built a custom declarative pipeline using LangChain Expression Language (LCEL). Combined highly optimized local vector embeddings (`sentence-transformers`) with a production-grade **Qdrant** vector store isolated in a Docker container. Orchestrated localized inference utilizing **Ollama (Llama 3)** inside a hybrid, cross-platform client-server architecture (macOS M2 server / Windows client) to efficiently distribute computing load via a local network. Integrated rigorous Pydantic v2 data structure validation and automated vector dimension conflict alignment.<br>**Notebook:** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3A?style=flat&logo=chainlink&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FFD21E?style=flat) ![Qdrant](https://img.shields.io/badge/Qdrant-FF4B4B?style=flat&logo=qdrant&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=linux&logoColor=white) | ~20s response time on full local hardware constraint.<br>Privacy-first approach with zero external API dependencies or data leaks. |
-| **Final competition ODS december 2025** | **Goal:** Build a multi‑class classification model to identify an employee by their turnstile access timestamps and detect cases where one person uses another’s pass.<br> **Open Data Science** [link](https://ods.ai/tracks/classic-models-autumn25/leaderboard) | ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![CatBoost](https://img.shields.io/badge/CatBoost-613A93?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMiAxNWwtNS01IDEuNDEtMS40MUwxMCAxNC4xN2w3LjU5LTcuNTlMMTkgOGwtOSA5eiIvPjwvc3ZnPg==&logoColor=white) | **13th place** |
-| **Energy Consumption Forecasting** | **Goal:** Predict future energy consumption ('American Electric Power') based on historical data.<br>**Approach:** Implemented rigorous **time-series** feature engineering (Lags, Rolling Means, Cyclic Encoding) and a **Ridge** Regression model.<br>**Notebook:** [Repository](https://github.com/Artemjzhukov/Portfolio/blob/main/energy-consumption-forecasting/) · [Notebook](https://github.com/Artemjzhukov/Portfolio/blob/main/energy-consumption-forecasting/Energy_consumption.ipynb) | ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Sklearn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) | 🏆 **R² Score: 0.96** |
-| **50 Startups** | **Goal:** Predict startup profitability based on company characteristics.<br>**Approach:** Comparison between Linear and Gradient Boosting Regressors with EDA and Preprocessing.<br>**Notebook:** [Repository](https://github.com/Artemjzhukov/Portfolio/tree/main/50-startups-regression) · [Notebook](https://github.com/Artemjzhukov/Portfolio/blob/main/50-startups-regression/50_startups.ipynb) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) | 🏆 **R² Score: 0.94** |
+I also placed **13th (top 10%)** in the Open Data Science community ML competition,
+Autumn 2025, and hold the IBM Data Science Professional Certificate.
 
-## 🛠️ Tech Stack
-**Data Science & ML:** ![Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-orange?style=for-the-badge&logo=Jupyter) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Sklearn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)  
+## Data engineering behind the models
 
-## 📫 Connect with me
-[![LinkedIn][linkedin-icon]](https://www.linkedin.com/in/artemjzhukov/)  [![Email][email-icon]](mailto:artemjzhukov@gmail.com)
+| Project | What it is | Stack |
+|---|---|---|
+| **[career_ops_dbt](https://github.com/Artemjzhukov/Portfolio/tree/main/career_ops_dbt)** | dbt + DuckDB star schema over plain-text TSVs: staging/intermediate/marts, SCD2 snapshot, unit tests on the join and repost logic, sqlfluff, CI on every push | dbt, DuckDB, SQL, Python |
+| **[history-rag](https://github.com/Artemjzhukov/Portfolio/tree/main/history-rag)** | Local RAG over an assessment knowledge base: LangChain LCEL, Qdrant in Docker, Llama 3 via Ollama, Pydantic validation, evaluation suite before scaling the corpus | Python, LangChain, Qdrant, Ollama |
+| **[English-tutor](https://github.com/Artemjzhukov/Portfolio/tree/main/English-tutor) + home automations** | Telegram tutor with Whisper voice input, LLM lessons cached in SQLite, SRS review and Anki export; n8n flows for reminders, email triage and drafts, receipts to Notion and a monthly budget in pandas | Python, n8n, SQLite, Telegram Bot API, Whisper |
+| **[agentic-analytics-pipeline](https://github.com/Artemjzhukov/agentic-analytics-pipeline)** | Tooling written by directing a coding agent: API scanner over Greenhouse, Lever, Ashby, Workday, portal audit, local notes editor with backup, canonical locked writes | Node.js, Playwright, YAML/TSV |
 
-[linkedin-icon]: https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin
-[email-icon]: https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white
+## Where the analytics happened
+
+- **Senior Data Analyst, Maykor** (2017-2019): Oracle/SQL ordering model, 5 Tableau
+  dashboards for a major oil company's project budgeting, reporting for a 16-person
+  procurement function in a $200M+ outsourcing group.
+- **Senior Data Analyst, Hairshop** (2013-2017): procurement analytics inside MS Navision,
+  multi-scenario financial forecasts, assortment optimisation.
+- **Data Analyst, Unident** (2008-2012): expiry-date control through per-item unique IDs,
+  inventory planning, supplier settlement.
+- **Independent Data Scientist / Financial Analyst** (2019-now): budgets, unit economics
+  and paid-acquisition experiments for early-stage EdTech products.
+
+## Stack
+
+Python · Pandas · NumPy · scikit-learn · XGBoost / LightGBM / CatBoost · SHAP · SMOTE ·
+statistics (ANOVA, Lasso, feature selection) · SQL (Oracle, DuckDB) · dbt · Tableau ·
+Excel · Jupyter · LangChain · Qdrant · Ollama · Docker · Git
