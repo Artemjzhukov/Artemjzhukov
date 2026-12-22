@@ -12,10 +12,10 @@ including financial modelling and budgeting for early-stage EdTech teams.
 
 | Model | Problem | Approach | Result |
 |---|---|---|---|
-| Bankruptcy scoring | Early-warning credit risk on 95 candidate variables | ANOVA, Lasso and SFS down to 30 features, then CatBoost | **ROC-AUC 0.954** |
+| Bankruptcy scoring | Early-warning credit risk on 95 candidate variables | ANOVA, SFS and Lasso for feature selection (Lasso L1 keeps 31), then CatBoost | **ROC-AUC 0.9419** on the 31 selected, **0.9509** on all 95 |
 | Energy demand forecasting | Grid load for generation planning | Ridge regression, lag features, cyclical encoding | **R² 0.96** |
-| Churn-shaped class imbalance | Wine quality with a heavy minority class | Stratified split, over/under-sampling comparison, voting ensemble, SHAP for drivers | **F1 0.71, PR-AUC 0.83** |
-| Startup profitability | Regression on a small 50-row sample | EDA, preprocessing, linear regression vs gradient boosting | **R² 0.94** |
+| Class imbalance | White-wine quality binarised to good vs ordinary, heavy minority class | Stratified split, over/under-sampling comparison, voting ensemble | **F1 0.71, PR-AUC 0.83** |
+| Startup profitability | Regression on a small 50-row sample | EDA, preprocessing, linear regression vs gradient boosting | **R² 0.79** on a 15-row holdout (0.94 in-sample) |
 | Supply-chain ordering (Maykor) | 30-40 daily requests, ~200 SKUs, buying at unit prices | Consumption statistics per district, analogue matching for the catalogue, lifecycle-end pull-in | Costs down by up to **$500K/month**, repair turnaround **-50%**, inventory turnover **+35%** |
 | Assortment and stock (Hairshop) | Dead stock and stockouts | Pareto analysis, per-item consumption statistics in MS Navision, multi-scenario forecasts with currency risk | Dead stock **-$200K (-30%)**, turnover **1.7x**, revenue **+15%** |
 
@@ -45,6 +45,6 @@ Autumn 2025, and hold the IBM Data Science Professional Certificate.
 
 ## Stack
 
-Python · Pandas · NumPy · scikit-learn · XGBoost / LightGBM / CatBoost · SHAP · SMOTE ·
+Python · Pandas · NumPy · scikit-learn · XGBoost / LightGBM / CatBoost · SMOTE ·
 statistics (ANOVA, Lasso, feature selection) · SQL (Oracle, DuckDB) · dbt · Tableau ·
 Excel · Jupyter · LangChain · Qdrant · Ollama · Docker · Git
